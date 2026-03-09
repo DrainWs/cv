@@ -2,40 +2,96 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Резюме - [Олексюк]</title>
+    <title>Резюме | Олексюк Артем</title>
 </head>
 <body>
-    <h1>Артем Олексюк</h1>
+    
+    <h1 align="center">Олексюк Артем</h1>
+    <h3 align="center">Студент НУ "Львівська політехніка" | Майбутній фахівець з кібербезпеки</h3>
+    <hr>
+
+    <ul>
+        <li><a href="#about">Коротко про мене</a></li>
+        <li><a href="#study">Навчання</a></li>
+        <li><a href="#competences">Компетенції та навички</a></li>
+        <li><a href="#contact-info">Зв'язок зі мною</a></li>
+    </ul>
+    <hr>
+
+    <h2 id="about">Коротко про мене</h2>
+    <p>Вітаю! Мене звати Артем, я здобуваю вищу освіту за спеціальністю <em>"Кібербезпека"</em> у <strong>Львівській політехніці</strong>.</p>
+    <p>Захоплююсь вивченням інформаційних технологій, зокрема безпекою мереж та основами веб-розробки. Прагну здобути практичний досвід та поглибити свої знання у програмуванні.</p>
+
+    <h2 id="study">Навчання</h2>
+    <ul>
+        <li>
+            <strong>Національний університет "Львівська політехніка"</strong>
+            <br>Освітній ступінь: Бакалавр 
+            <br>Спеціальність: Кібербезпека (2024 - 2028)
+        </li>
+    </ul>
+
+    <h2 id="competences">Компетенції та Навички</h2>
+    <table border="1" cellpadding="8" cellspacing="0" width="80%">
+        <tr align="left">
+            <th>Сфера</th>
+            <th>Технології / Інструменти</th>
+            <th>Рівень володіння</th>
+        </tr>
+        <tr>
+            <td>Веб-розробка</td>
+            <td>Основи HTML, робота з тегами</td>
+            <td>Добре</td>
+        </tr>
+        <tr>
+            <td>Мови програмування</td>
+            <td>Python, базові алгоритми</td>
+            <td>Початковий</td>
+        </tr>
+        <tr>
+            <td>Робоче середовище</td>
+            <td>Git, GitHub, Термінал macOS, VS Code</td>
+            <td>Середній</td>
+        </tr>
+    </table>
+
+    <h2>Володіння мовами</h2>
+    <ol>
+        <li><strong>Українська</strong> — вільне володіння (рідна)</li>
+        <li><strong>Англійська</strong> — середній рівень (Intermediate)</li>
+        <li><strong>Німецька</strong> — базовий рівень (A1/A2)</li>
+    </ol>
+
+    <h2 id="contact-info">Зв'язок зі мною</h2>
     <p>
-        <strong>Email:</strong> artemoleksyk1489@email.com <br>
-        <strong>Телефон:</strong> +380961734101
+        <b>Електронна пошта:</b> <a href="mailto:твій.email@gmail.com">твій.email@gmail.com</a><br>
+        <b>Мобільний телефон:</b> +380 (XX) XXX-XX-XX<br>
+        <b>Локація:</b> м. Львів, Україна
     </p>
 
-    <hr> <h2>Про мене</h2>
-    <p>Студент, який активно вивчає веб-розробку. Шукаю можливості для застосування своїх знань на практиці та здобуття нового досвіду.</p>
+    <h2>Надіслати повідомлення</h2>
+    <form action="#" method="get">
+        <p>
+            <label for="sender-name">Ваше ПІБ:</label><br>
+            <input type="text" id="sender-name" name="name" required placeholder="Введіть ім'я">
+        </p>
+        <p>
+            <label for="sender-email">Ваша пошта:</label><br>
+            <input type="email" id="sender-email" name="email" required placeholder="email@example.com">
+        </p>
+        <p>
+            <label for="message">Текст повідомлення:</label><br>
+            <textarea id="message" name="message" rows="5" cols="50" required placeholder="Напишіть щось..."></textarea>
+        </p>
+        <button type="reset">Очистити форму</button>
+        <button type="submit">Відправити дані</button>
+    </form>
 
-    <h2>Досвід роботи</h2>
-    <ul>
-        <li>
-            <h3>Назва компанії або проєкту — Посада</h3>
-            <p><em>Місяць Рік – Місяць Рік</em></p>
-            <p>Опис твоїх обов'язків. Наприклад: розробка базової структури веб-сторінок, робота з Git, написання документації.</p>
-        </li>
-        </ul>
+    <br>
+    <hr>
+    <p align="right">
+        <i>© 2026 Олексюк Артем — Лабораторна робота №2 з HTML</i>
+    </p>
 
-    <h2>Освіта</h2>
-    <ul>
-        <li>
-            <h3>Назва твого Університету</h3>
-            <p>Спеціальність "[Назва]", Ступінь "[Бакалавр/Магістр]" (Рік вступу - Рік випуску)</p>
-        </li>
-    </ul>
-
-    <h2>Навички</h2>
-    <ul>
-        <li>HTML5</li>
-        <li>Основи роботи з Git та GitHub</li>
-        <li>Командна робота</li>
-    </ul>
 </body>
 </html>
