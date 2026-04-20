@@ -1,0 +1,339 @@
+/* --- ГЛОБАЛЬНІ СТИЛІ: СУЧАСНИЙ ШРИФТ ТА КОЛЬОРИ --- */
+:root {
+    /* Світла тема (дорога палітра) */
+    --bg-color: #f4f7f6; /* Легкий сіро-блакитний фон */
+    --paper-color: #ffffff;
+    --text-main: #2d3436; /* Глибокий вугільний */
+    --text-secondary: #636e72; /* М'який сірий */
+    --accent-color: #e3098c; /* Яскравий професійний синій */
+    --left-col-bg: #005269; /* Темний графіт */
+    --left-col-text: #dfe6e9;
+    --border-color: #eee;
+    --shadow: 0 10px 30px rgba(0,0,0,0.05);
+    --transition: all 0.3s ease;
+}
+
+body.dark-mode {
+    /* Нічна тема (premium dark) */
+    --bg-color: #121212;
+    --paper-color: #1e1e1e;
+    --text-main: #dfe6e9;
+    --text-secondary: #b2bec3;
+    --accent-color: #74b9ff; /* Світліший синій для контрасту */
+    --left-col-bg: #000000;
+    --left-col-text: #eee;
+    --border-color: #333;
+    --shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Використовуємо системні шрифти для швидкості та сучасності (як в Apple/Google) */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    transition: var(--transition);
+    padding-bottom: 50px;
+}
+
+/* --- НАВІГАЦІЯ ТА ВЕРХНІЙ БЛОК --- */
+.top-nav {
+    background-color: var(--paper-color);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    position: sticky; top: 0; z-index: 100;
+    transition: var(--transition);
+}
+
+.top-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.top-nav li { margin: 0 15px; }
+
+.top-nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+    opacity: 0.8;
+}
+
+.top-nav a:hover {
+    color: var(--accent-color);
+    opacity: 1;
+}
+
+.top-hr { display: none; } /* Прибираємо стару лінію */
+
+/* Кнопка теми - робимо стильною */
+.theme-btn {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    transition: var(--transition);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.theme-btn:hover {
+    background-color: var(--accent-color);
+    color: white;
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 12px rgba(9, 132, 227, 0.2);
+}
+
+/* --- ГОЛОВНИЙ КОНТЕЙНЕР РЕЗЮМЕ --- */
+.resume-wrapper {
+    display: flex;
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: var(--paper-color);
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    overflow: hidden; /* Щоб закруглити краї колон */
+    transition: var(--transition);
+}
+
+/* --- ЛІВА КОЛОНКА (СТИЛЬНИЙ ГРАФІТ) --- */
+.left-column {
+    width: 32%;
+    background-color: var(--left-col-bg);
+    color: var(--left-col-text);
+    padding: 50px 35px;
+    transition: var(--transition);
+}
+
+.left-column h2 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--accent-color); /* Акцент на заголовках */
+    margin-top: 35px;
+    margin-bottom: 15px;
+    letter-spacing: 1.5px;
+}
+
+.left-column h2:first-of-type { margin-top: 0; }
+
+.left-column p, .left-column ol {
+    font-size: 14px;
+    color: var(--left-col-text);
+    opacity: 0.9;
+    line-height: 1.7;
+}
+
+.left-column b { color: #fff; font-weight: 600; }
+
+.left-column a {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    transition: var(--transition);
+}
+
+.left-column a:hover { border-bottom-color: var(--accent-color); color: var(--accent-color); }
+
+/* Список мов */
+.languages-list { list-style: none; }
+.languages-list li {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column; /* Мова зверху, рівень знизу */
+}
+
+.languages-list strong { font-size: 15px; font-weight: 600; color: #fff; }
+
+.left-column .language-level {
+    font-size: 12px;
+    color: var(--left-col-text);
+    opacity: 0.7;
+    margin-top: 2px;
+}
+
+/* --- ПРАВА КОЛОНКА (ЧИСТА ТА ПРОСТОРА) --- */
+.right-column {
+    width: 68%;
+    padding: 60px 70px;
+    background-color: var(--paper-color);
+    transition: var(--transition);
+}
+
+/* Заголовок ПІБ */
+.right-column header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-top: 0;
+    margin-bottom: 5px;
+    letter-spacing: -1px;
+}
+
+.right-column .right-header-title {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--text-secondary);
+    margin-top: 0;
+    margin-bottom: 35px;
+}
+
+/* Текст Про мене */
+#about {
+    font-size: 16px;
+    color: var(--text-main);
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.right-column strong { font-weight: 600; color: var(--text-main); }
+.right-column em { color: var(--accent-color); font-style: normal; font-weight: 500; }
+
+.right-column hr {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    margin: 35px 0;
+}
+
+/* Секції */
+.right-column h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-top: 0;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+    display: flex; align-items: center;
+}
+/* Можна додати тонку лінію біля заголовка */
+.right-column h2::after {
+    content: ''; flex: 1; height: 1px; background-color: var(--border-color); margin-left: 20px;
+}
+
+/* Освіта */
+.education-list { list-style: none; }
+.education-list li strong { font-size: 18px; font-weight: 600; }
+.education-list li .institution { font-size: 16px; color: var(--text-main); margin: 5px 0; }
+.education-list li .education-dates { font-size: 13px; color: var(--text-secondary); font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; }
+.education-list li .education-details { font-size: 15px; color: var(--text-secondary); line-height: 1.6; }
+
+/* ПРОГРЕС-БАРИ НАВИЧОК (СУЧАСНИЙ ДИЗАЙН) --- */
+.skill-bars { margin-top: 25px; }
+.skill { margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between;}
+.skill-name { font-size: 14px; font-weight: 500; color: var(--text-main); width: 30%; padding-right: 20px;}
+.progress-bar-container { width: 70%; height: 8px; background-color: var(--bg-color); border-radius: 4px; overflow: hidden; position: relative;}
+.progress-bar { height: 100%; background-color: var(--accent-color); border-radius: 4px; transition: width 1s ease-in-out; box-shadow: 0 2px 5px rgba(9, 132, 227, 0.1); }
+
+/* --- КОМЕНТАРІ З API (Пункт 2) --- */
+.comments-container { margin-top: 20px; }
+.comment-box {
+    background-color: var(--bg-color);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+.comment-box:hover { border-color: var(--accent-color); box-shadow: var(--shadow); }
+.comment-email { font-weight: 600; font-size: 14px; color: var(--accent-color); margin-bottom: 8px; }
+.comment-body { font-size: 14px; color: var(--text-secondary); font-style: italic; margin: 0; line-height: 1.5; }
+
+/* --- МОДАЛЬНЕ ВІКНО (Пункт 3) - ЧИСТИЙ ДИЗАЙН --- */
+.modal {
+    display: none; position: fixed; z-index: 1000; left: 0; top: 0;
+    width: 100%; height: 100%; overflow: auto;
+    background-color: rgba(0,0,0,0.5); /* Темніший оверлей */
+    backdrop-filter: blur(5px); /* Ефект розмиття фону (як в macOS) */
+    transition: var(--transition);
+}
+
+.modal-content {
+    background-color: var(--paper-color);
+    margin: 8% auto; 
+    padding: 40px;
+    border-radius: 12px;
+    width: 90%; max-width: 500px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    position: relative;
+    transition: var(--transition);
+}
+
+.close-btn {
+    position: absolute; top: 15px; right: 20px;
+    color: var(--text-secondary); font-size: 24px; font-weight: bold; cursor: pointer;
+    transition: var(--transition);
+}
+.close-btn:hover { color: #ff7675; transform: rotate(90deg); }
+
+.modal-content h2 { font-size: 24px; font-weight: 700; margin-bottom: 25px; text-align: center; color: var(--text-main); }
+
+#contact-form p { margin-bottom: 18px; }
+#contact-form label { font-size: 13px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 5px; }
+#contact-form input, #contact-form textarea {
+    width: 100%; padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit; font-size: 14px;
+    background-color: var(--paper-color);
+    color: var(--text-main);
+    transition: var(--transition);
+}
+
+#contact-form input:focus, #contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(9, 132, 227, 0.1);
+}
+
+#contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    background-color: var(--accent-color);
+    color: white;
+    margin-top: 10px;
+}
+
+#contact-form button:hover {
+    background-color: #0873c4;
+    box-shadow: 0 5px 15px rgba(9, 132, 227, 0.3);
+    transform: translateY(-1px);
+}
+
+footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 70px;
+    text-align: right;
+    transition: var(--transition);
+}
+
+.footer-hr { display: none; } 
+
+footer p { padding: 10px 0; margin: 0; font-size: 12px; color: var(--text-secondary); opacity: 0.7;}
+
+#footer-system-info { font-style: italic; margin-top: -5px; opacity: 0.5;}

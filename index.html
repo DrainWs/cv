@@ -3,95 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <title>Резюме | Олексюк Артем</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
 </head>
 <body>
     
-    <h1 align="center">Олексюк Артем</h1>
-    <h3 align="center">Студент НУ "Львівська політехніка" | Майбутній фахівець з кібербезпеки</h3>
-    <hr>
+    <nav class="top-nav">
+        <ul>
+            <li><a href="#about">Про мене</a></li>
+            <li><a href="#study">Навчання</a></li>
+            <li><a href="#competences">Навички</a></li>
+            <li><a href="#contact-info">Контакти</a></li>
+            <li><button id="theme-toggle" class="theme-btn">Змінити тему 🌙</button></li>
+        </ul>
+    </nav>
+    <hr class="top-hr">
 
-    <ul>
-        <li><a href="#about">Коротко про мене</a></li>
-        <li><a href="#study">Навчання</a></li>
-        <li><a href="#competences">Компетенції та навички</a></li>
-        <li><a href="#contact-info">Зв'язок зі мною</a></li>
-    </ul>
-    <hr>
+    <div class="resume-wrapper">
+        <aside class="left-column">
+            <h2>КОНТАКТИ</h2>
+            <p>
+                <b>Email:</b> <a href="mailto:artemoleksyk1489@gmail.com">artemoleksyk1489@gmail.com</a><br>
+                <b>Телефон:</b> +380961734100<br>
+                <b>Місто:</b> м. Львів, Україна
+            </p>
+            <h2>МОВИ</h2>
+            <ol class="languages-list">
+                <li><strong>Українська</strong> <span class="language-level">Рідна мова</span></li>
+                <li><strong>Англійська</strong> <span class="language-level">Intermediate</span></li>
+                <li><strong>Німецька</strong> <span class="language-level">A1/A2</span></li>
+            </ol>
+        </aside>
 
-    <h2 id="about">Коротко про мене</h2>
-    <p>Вітаю! Мене звати Артем, я здобуваю вищу освіту за спеціальністю <em>"Кібербезпека"</em> у <strong>Львівській політехніці</strong>.</p>
-    <p>Захоплююсь вивченням інформаційних технологій, зокрема безпекою мереж та основами веб-розробки. Прагну здобути практичний досвід та поглибити свої знання у програмуванні.</p>
+        <main class="right-column">
+            <header>
+                <h1>Олексюк Артем</h1>
+                <h3 class="right-header-title">Студент НУ "Львівська політехніка" | Майбутній фахівець з кібербезпеки</h3>
+            </header>
+            
+            <p id="about">Вітаю! Мене звати Артем, я здобуваю вищу освіту за спеціальністю <em>"Кібербезпека"</em> у <strong>Львівській політехніці</strong>. Захоплююсь вивченням інформаційних технологій, зокрема безпекою мереж та основами веб-розробки. Прагну здобути практичний досвід та поглибити свої знання у програмуванні.</p>
+            <hr>
 
-    <h2 id="study">Навчання</h2>
-    <ul>
-        <li>
-            <strong>Національний університет "Львівська політехніка"</strong>
-            <br>Освітній ступінь: Бакалавр 
-            <br>Спеціальність: Кібербезпека (2024 - 2028)
-        </li>
-    </ul>
+            <h2 id="study">Освіта і кваліфікації</h2>
+            <ul class="education-list">
+                <li>
+                    <strong>Бакалавр (навчаюсь)</strong>
+                    <p class="institution">Національний університет «Львівська політехніка», Львів</p>
+                    <p class="education-dates">вер 2024 — тепер</p>
+                    <p class="education-details">Спеціальність: Кібербезпека (KB). Вивчаю основи захисту інформації, мережеву безпеку, веб-технології та програмування. Курс: 2.</p>
+                </li>
+            </ul>
+            <hr>
 
-    <h2 id="competences">Компетенції та Навички</h2>
-    <table border="1" cellpadding="8" cellspacing="0" width="80%">
-        <tr align="left">
-            <th>Сфера</th>
-            <th>Технології / Інструменти</th>
-            <th>Рівень володіння</th>
-        </tr>
-        <tr>
-            <td>Веб-розробка</td>
-            <td>Основи HTML, робота з тегами</td>
-            <td>Добре</td>
-        </tr>
-        <tr>
-            <td>Мови програмування</td>
-            <td>Python, базові алгоритми</td>
-            <td>Початковий</td>
-        </tr>
-        <tr>
-            <td>Робоче середовище</td>
-            <td>Git, GitHub, Термінал macOS, VS Code</td>
-            <td>Середній</td>
-        </tr>
-    </table>
+            <h2 id="competences">Навички</h2>
+            <div class="skill-bars">
+                <div class="skill"><span class="skill-name">HTML / CSS</span><div class="progress-bar-container"><div class="progress-bar" style="width: 35%;"></div></div></div>
+                <div class="skill"><span class="skill-name">Git / GitHub / VS Code</span><div class="progress-bar-container"><div class="progress-bar" style="width: 40%;"></div></div></div>
+                <div class="skill"><span class="skill-name">Python / JavaScript</span><div class="progress-bar-container"><div class="progress-bar" style="width: 40%;"></div></div></div>
+            </div>
+            <hr>
 
-    <h2>Володіння мовами</h2>
-    <ol>
-        <li><strong>Українська</strong> — вільне володіння (рідна)</li>
-        <li><strong>Англійська</strong> — середній рівень (Intermediate)</li>
-        <li><strong>Німецька</strong> — базовий рівень (A1/A2)</li>
-    </ol>
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-section" class="comments-container">
+                <p>Завантаження відгуків...</p>
+            </div>
+        </main>
+    </div>
 
-    <h2 id="contact-info">Зв'язок зі мною</h2>
-    <p>
-        <b>Електронна пошта:</b> <a href="mailto:твій.email@gmail.com">твій.email@gmail.com</a><br>
-        <b>Мобільний телефон:</b> +380 (XX) XXX-XX-XX<br>
-        <b>Локація:</b> м. Львів, Україна
-    </p>
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Залиште свій відгук</h2>
+            <form action="https://formspree.io/f/mwvwzgdb" method="POST" id="contact-form">
+                <p><label>Ваше ПІБ:</label><br><input type="text" name="name" required></p>
+                <p><label>Ваша пошта:</label><br><input type="email" name="email" required></p>
+                <p><label>Номер телефону:</label><br><input type="tel" name="phone" required></p>
+                <p><label>Повідомлення:</label><br><textarea name="message" rows="4" required></textarea></p>
+                <button type="submit">Відправити дані</button>
+            </form>
+        </div>
+    </div>
 
-    <h2>Надіслати повідомлення</h2>
-    <form action="#" method="get">
-        <p>
-            <label for="sender-name">Ваше ПІБ:</label><br>
-            <input type="text" id="sender-name" name="name" required placeholder="Введіть ім'я">
-        </p>
-        <p>
-            <label for="sender-email">Ваша пошта:</label><br>
-            <input type="email" id="sender-email" name="email" required placeholder="email@example.com">
-        </p>
-        <p>
-            <label for="message">Текст повідомлення:</label><br>
-            <textarea id="message" name="message" rows="5" cols="50" required placeholder="Напишіть щось..."></textarea>
-        </p>
-        <button type="reset">Очистити форму</button>
-        <button type="submit">Відправити дані</button>
-    </form>
-
-    <br>
-    <hr>
-    <p align="right">
-        <i>© 2026 Олексюк Артем — Лабораторна робота №2 з HTML</i>
-    </p>
+    <footer>
+        <hr class="footer-hr">
+        <p align="right"><i>© 2026 Олексюк Артем — Лабораторна робота №4 з JS</i></p>
+        <p align="right" id="footer-system-info" style="font-size: 10px; color: gray;"></p>
+    </footer>
 
 </body>
 </html>
